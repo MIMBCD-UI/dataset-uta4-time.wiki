@@ -22,7 +22,7 @@ Below, you will find answers to all of your questions. Bookmark this page and ch
 
 #### What is personal and sensitive data?
 
-The [`dataset-uta4-sus`](https://github.com/MIMBCD-UI/dataset-uta4-time) repository is relating data to a living individual. However, this *dataset* does not allow the individual to be identified from the information itself since patients are anonymized.
+The [`dataset-uta4-time`](https://github.com/MIMBCD-UI/dataset-uta4-time) repository is relating data to a living individual. However, this *dataset* does not allow the individual to be identified from the information itself since patients are anonymized.
 
 #### What data, and at what level can be shared?
 
