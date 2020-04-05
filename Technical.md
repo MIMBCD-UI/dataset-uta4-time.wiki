@@ -24,6 +24,22 @@ The first step to do is to import the project data. Often, we will work with dat
 
 We are now ready to import the [CSV](https://en.wikipedia.org/wiki/Comma-separated_values) file into [Python](https://www.python.org/) using `read_csv()` from the [Pandas](https://pandas.pydata.org) library. The following example shows a particular use case of a possible solution.
 
+###### Example
+
+```Python
+import pandas as pd
+df = pd.read_csv('dataset-uta4-time/dataset/main_sheet.csv')
+print(df.head(5))
+```
+
 ### Writer
 
 Now, if we want to export [Pandas](https://pandas.pydata.org) `DataFrame` to a [CSV](https://en.wikipedia.org/wiki/Comma-separated_values) file we can use the `to_csv` function. When storing a `DataFrame` object into a [CSV](https://en.wikipedia.org/wiki/Comma-separated_values) file using the `to_csv` method, we probably won't be needing to store the preceding indices (see [next section](#objects-)) of each row of the `DataFrame` object. Therefore, we can avoid that by passing a `False` boolean value to `index` parameter. What makes it easier.
+
+###### Example
+
+```Python
+import pandas as pd
+...
+df.to_csv('dataset-uta4-time/dataset/main_sheet_copy.csv')
+```
